@@ -65,6 +65,8 @@ feel free to reach out.
 
 - Blog: https://nathanbsmith729.substack.com/
 
+- X: https://x.com/NathanS729
+
 Thank you for reading!
 
 
