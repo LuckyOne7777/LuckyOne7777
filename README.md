@@ -31,15 +31,28 @@ Built to support **evaluation and analysis**, not optimization or monetization.
 
 
 
-### **[ChatGPT Micro Cap Experiment](https://github.com/LuckyOne7777/ChatGPT-Micro-Cap-Experiment)**
+### **[Evaluating ChatGPT as a Portfolio Decision-Maker in Micro-Cap Equities](https://github.com/LuckyOne7777/LLM-Trading-Lab/blob/main/Experiments/chatgpt_micro-cap/evaluation/paper.pdf)**
 An exploratory evaluation of ChatGPT trading micro-cap stocks over a six month timeframe:
+- Detailed methodology and failure modes 
 - Prompting consisted of daily updates and weekly deep research
+- Fully documented scripts, graphing, artifacts, etc.
 - Provided blog updates every week on performance
-- Full evaluation report coming soon
 
 **Note: This repo will eventually be powered by LIBB and provide a platform for all my future LLM trading experiments.**
 
 ---
+
+### **[LLM Trading Lab](https://github.com/LuckyOne7777/LLM-Trading-Lab)**
+
+A research-oriented workspace for running and evaluating AI-driven trading experiments.  
+This repository serves as a baseline platform for future studies, with a focus on behavioral analysis, reproducibility, and transparent documentation rather than performance optimization.
+
+
+A platform for evaluating LLM trading experiments:
+- forward-only experimental design  
+- transparent logging and artifacts  
+- research analysis over optimization  
+- reusable structure for future experiments
 
 ## Notes
 
