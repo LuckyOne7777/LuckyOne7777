@@ -29,7 +29,7 @@ A lightweight internal framework for logging and analyzing LLM trading behavior:
 
 Built to support **evaluation and analysis**, not optimization or monetization.
 
-
+---
 
 ### **[Evaluating ChatGPT as a Portfolio Decision-Maker in Micro-Cap Equities](https://github.com/LuckyOne7777/LLM-Trading-Lab/blob/main/Experiments/chatgpt_micro-cap/evaluation/paper.pdf)**
 An exploratory evaluation of ChatGPT trading micro-cap stocks over a six month timeframe:
@@ -37,9 +37,7 @@ An exploratory evaluation of ChatGPT trading micro-cap stocks over a six month t
 - Prompting consisted of daily updates and weekly deep research
 - Fully documented scripts, graphing, artifacts, etc.
 - Provided blog updates every week on performance
-
-**Note: This repo will eventually be powered by LIBB and provide a platform for all my future LLM trading experiments.**
-
+  
 ---
 
 ### **[LLM Trading Lab](https://github.com/LuckyOne7777/LLM-Trading-Lab)**
@@ -52,7 +50,10 @@ A platform for evaluating LLM trading experiments:
 - forward-only experimental design  
 - transparent logging and artifacts  
 - research analysis over optimization  
-- reusable structure for future experiments
+- powered by LIBB for all future experiments
+- monthly blog updates will document the progress of experiments
+
+---
 
 ## Notes
 
@@ -80,21 +81,6 @@ feel free to reach out.
 
 - X: https://x.com/NathanS729
 
+---
+
 Thank you for reading!
-
-
-
-<!--
-**LuckyOne7777/LuckyOne7777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
